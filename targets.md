@@ -82,7 +82,7 @@ There's an up-to-date list on the [wiki](https://github.com/z88dk/z88dk/wiki/Pla
         </ul>
     </td>
 </tr>
-<tr><th>Japanese Hardware</th><th>Sharp Hardware</h><tr>
+<tr><th>Japanese & Korean Hardware</th><th>Sharp Hardware</h><tr>
 <tr>
     <td>
         <ul>
@@ -91,7 +91,9 @@ There's an up-to-date list on the [wiki](https://github.com/z88dk/z88dk/wiki/Pla
             <li>Casio FP-1100</li>
             <li>Casio PV-1000</li>
             <li>Mitsubishi Multi8</li>
+            <li>NEC PC-8001</li>
             <li>NEC PC-8801</li>
+            <li>Samsung SPC-1500</li>
             <li>Sanyo MBC-200,225,1200,1250</li>
             <li>Sony SMC-70/SMC-777 (native)</li>
             <li>S-OS (The Sentinel)</li>
@@ -229,6 +231,8 @@ There's an up-to-date list on the [wiki](https://github.com/z88dk/z88dk/wiki/Pla
         <ul>
             <li>8080</li>
             <li>8085</li>
+            <li>KR580VM1)</li>
+            <li>SM83 (gbz80)</li>
             <li>Z80</li>
             <li>Z180</li>
             <li>EZ80 (ADL=0)</li>
